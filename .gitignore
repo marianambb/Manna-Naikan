@@ -1,0 +1,20 @@
+# credenciais da rede (copiar de segredos_exemplo.h)
+firmware/src/segredos.h
+firmware/.pio/
+firmware/.vscode/
+
+# script de visao: mantido separadamente pelas autoras
+visao/
+
+# dados das sessoes (fisiologicos) e saidas geradas
+offline/dados/
+offline/saida/
+sessoes/
+
+# audios gerados por gerar_audios.py
+audios/
+*.wav
+
+__pycache__/
+*.pyc
+*.png
